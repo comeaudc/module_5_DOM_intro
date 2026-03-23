@@ -1,0 +1,31 @@
+/* Base code */
+html,
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* When you calc height & width, it includes border & margin */
+  height: 100%;
+  text-align: center;
+}
+
+*::before,
+*::after,
+* {
+  box-sizing: inherit;
+  font-size: 1.2rem;
+}
+
+.crossOff {
+  text-decoration: line-through;
+}
+
+.popup {
+  border: 5px ridge black;
+  width: 200px;
+  border-radius: 25px;
+}
+
+.hide {
+  display: none;
+}
